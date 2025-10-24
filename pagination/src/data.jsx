@@ -1,0 +1,23 @@
+const data = [
+    "1.nambi",
+    "2.nambi",
+    "3.nambi",
+    "4.nambi",
+    "5.nambi",
+    "6.nambi",
+    "7.nambi",
+    "8.nambi",
+    "9.nambi",
+    "10.nambi",
+    "11.nambi",
+    "12.nambi",
+    "13.nambi",
+    "14.nambi",
+    "15.nambi",
+    "16.nambi",
+    "17.nambi",
+    "18.nambi",
+    "19.nambi",
+    "20.nambi",
+]
+export default data
